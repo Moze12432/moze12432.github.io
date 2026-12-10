@@ -1,0 +1,5 @@
+340 ratings (340 new since the last run)
+examples: 150
+new rules: 0 skipped (--no-llm)
+datasets: 340 KTO rows, 0 DPO pairs
+report: reports/latest.md

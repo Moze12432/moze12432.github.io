@@ -1,0 +1,6 @@
+{
+  "ab_test": {
+    "enabled": true,
+    "share_with_lessons": 0.5
+  }
+}

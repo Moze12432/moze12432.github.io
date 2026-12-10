@@ -1,0 +1,62 @@
+# Weekly: turn MozeAI's ratings into a report + proposed lessons, and open a pull request.
+# Merging the pull request is the approval step - the app only uses what is on main.
+name: Learn from feedback
+
+on:
+  schedule:
+    - cron: "23 22 * * 0"    # Mondays 07:23 Korea time
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Run even if there are no new ratings"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: learn
+  cancel-in-progress: false
+
+jobs:
+  learn:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install
+        run: pip install requests matplotlib
+
+      - name: Learn from the ratings
+        env:
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+        run: python -u learn.py ${{ inputs.force && '--force' || '' }} 2>&1 | tee learn.log
+
+      - name: Open a pull request with what was learned
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ -z "$(git status --porcelain -- learned reports datasets)" ]; then
+            echo "Nothing new - no pull request."
+            exit 0
+          fi
+          branch="learn/$(date +%Y-%m-%d)"
+          git config user.name "mozeai-learner"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -b "$branch"
+          git add learned reports datasets
+          git commit -m "Learn from feedback ($(date +%Y-%m-%d))"
+          git push --force origin "$branch"
+          if gh pr view "$branch" > /dev/null 2>&1; then
+            gh pr edit "$branch" --body-file reports/latest.md
+          else
+            gh pr create --base main --head "$branch" \
+              --title "MozeAI: lessons from feedback ($(date +%Y-%m-%d))" --body-file reports/latest.md
+          fi

@@ -1,0 +1,681 @@
+{
+ "off": [
+  {
+   "id": "649c4c5e1d4a",
+   "time": "2026-12-09T03:02:39Z",
+   "rating": 1,
+   "reasons": [],
+   "comment": "",
+   "kind": "search",
+   "effort": "low",
+   "model": "openai/gpt-oss-120b",
+   "tools_offered": [
+    "browser_search"
+   ],
+   "tools_used": [
+    "searched the web"
+   ],
+   "files_used": false,
+   "examples_used": [],
+   "learned_version": "089da487a1",
+   "ab_arm": "control",
+   "think_seconds": 4.0,
+   "app_version": "8eb6c0e515",
+   "chat": "8bea4a19",
+   "turn": 1,
+   "shared_text": true,
+   "question": "What is the capital of Canada?",
+   "answer": "**Ottawa** is the capital city of Canada. This information reflects the current status as of the latest Wikipedia entry (accessed December 2026).",
+   "context": []
+  },
+  {
+   "id": "9c291949fd3b",
+   "time": "2026-12-09T03:01:23Z",
+   "rating": 1,
+   "reasons": [],
+   "comment": "",
+   "kind": "reason",
+   "effort": "medium",
+   "model": "openai/gpt-oss-120b",
+   "tools_offered": [
+    "browser_search",
+    "code_interpreter"
+   ],
+   "tools_used": [],
+   "files_used": false,
+   "examples_used": [],
+   "learned_version": "089da487a1",
+   "ab_arm": "control",
+   "think_seconds": 0.4,
+   "app_version": "8eb6c0e515",
+   "chat": "88e4de9d",
+   "turn": 1,
+   "shared_text": true,
+   "question": "How many chambers does the human heart have?",
+   "answer": "The human heart has **four chambers**:\n\n- **Two atria** (right and left) that receive blood.\n- **Two ventricles** (right and left) that pump blood out of the heart.  \n\nThese four chambers work together to circulate blood throughout the body.",
+   "context": []
+  },
+  {
+   "id": "a744d85da5af",
+   "time": "2026-12-09T02:59:49Z",
+   "rating": -1,
+   "reasons": [
+    "Too long"
+   ],
+   "comment": "[eval-agent] Accurate, but about 462 words with a 5-row table and four sections (limit 350).",
+   "kind": "reason",
+   "effort": "medium",
+   "model": "openai/gpt-oss-120b",
+   "tools_offered": [
+    "browser_search",
+    "code_interpreter"
+   ],
+   "tools_used": [],
+   "files_used": false,
+   "examples_used": [],
+   "learned_version": "089da487a1",
+   "ab_arm": "control",
+   "think_seconds": 0.4,
+   "app_version": "8eb6c0e515",
+   "chat": "91389758",
+   "turn": 1,
+   "shared_text": true,
+   "question": "How does a VPN protect your privacy?",
+   "answer": "**A VPN (Virtual Private Network) protects your privacy by creating an encrypted tunnel between your device and a remote VPN server, then routing all of your Internet traffic through that server.**  \n\n### What actually happens\n| Step | What the VPN does | How it helps privacy |\n|------|-------------------|----------------------|\n| 1. **Connection establishment** | Your client negotiates a secure protocol (e.g., OpenVPN, WireGuard, IKEv2) with the VPN server and creates a symmetric encryption key. | All data leaving your device is encrypted, so anyone who intercepts the packets (Wi‑Fi hotspot, ISP, government snooper) sees only ciphertext. |\n| 2. **IP address masking** | Your public IP address is replaced by the IP address of the VPN server. | Websites, advertisers, and trackers can no longer associate your activity with your home/ mobile IP or geographic location. |\n| 3. **Traffic tunneling** | All outgoing packets are encapsulated inside the encrypted tunnel and sent to the VPN server, which then forwards them to the destination (e.g., a website). | The destination sees the request as coming from the VPN server, not from you, preventing direct linkage between you and the service. |\n| 4. **Return path protection** | Responses from the destination travel back to the VPN server, are encrypted again, and travel through the tunnel to your device. | The same encryption that hides your outbound traffic also hides inbound data, protecting any sensitive information you receive (e.g., emails, messages). |\n| 5. **DNS handling (optional but common)** | The VPN can resolve DNS queries on its own resolvers instead of your ISP’s. | Prevents DNS‑level eavesdropping and “DNS leaks” that could reveal the sites you visit even if the HTTP traffic is encrypted. |\n\n### Core privacy benefits\n- **Encryption:** Confidentiality of data in transit; prevents passive eavesdropping.\n- **IP anonymity:** Hides your real IP address and location from websites, advertisers, and trackers.\n- **Network‑level obfuscation:** Masks the fact that you are using a VPN (some protocols add “obfuscation” to avoid detection by restrictive firewalls).\n- **Protection on insecure networks:** On public Wi‑Fi, a VPN stops other users on the same LAN from sniffing your traffic.\n- **Avoiding ISP profiling:** Your ISP sees only encrypted traffic to the VPN server, not the specific sites or services you use.\n\n### Limitations & caveats\n- **Trust in the VPN provider:** The provider can see your unencrypted traffic after it exits the tunnel, so you must trust its privacy policy and jurisdiction.\n- **Logging policies:** Some VPNs keep connection logs (timestamps, IPs) that could be subpoenaed.\n- **Endpoint security:** A VPN does not protect you from malware, phishing, or insecure websites (HTTPS is still needed).\n- **Performance impact:** Encryption adds latency and can reduce bandwidth, especially with distant servers.\n\n### Bottom line\nA VPN safeguards privacy by **encrypting your data, concealing your IP address, and preventing third parties (ISPs, Wi‑Fi operators, on‑path attackers) from linking your online activities to you**. Its effectiveness hinges on using a reputable, no‑logs provider and combining it with other good security practices (HTTPS, strong passwords, anti‑malware tools).",
+   "context": []
+  },
+  {
+   "id": "b03d4d79ce41",
+   "time": "2026-12-09T02:57:29Z",
+   "rating": 1,
+   "reasons": [],
+   "comment": "",
+   "kind": "math",
+   "effort": "high",
+   "model": "openai/gpt-oss-120b",
+   "tools_offered": [
+    "browser_search",
+    "code_interpreter"
+   ],
+   "tools_used": [],
+   "files_used": false,
+   "examples_used": [],
+   "learned_version": "089da487a1",
+   "ab_arm": "control",
+   "think_seconds": 0.9,
+   "app_version": "8eb6c0e515",
+   "chat": "2c07cf69",
+   "turn": 1,
+   "shared_text": true,
+   "question": "What is the probability of rolling a sum of 7 with two fair dice?",
+   "answer": "**\\( \\displaystyle \\frac{1}{6} \\) ≈ 16.67 %**\n\n**Explanation**\n\n- Each die has 6 faces, so the total number of equally likely outcomes for two dice is  \n  \\[6 \\times 6 = 36.\\]\n\n- The ordered pairs that give a sum of 7 are:  \n  \\((1,6), (2,5), (3,4), (4,3), (5,2), (6,1)\\) – 6 outcomes.\n\n- Probability = (favorable outcomes) / (total outcomes) = \\(\\frac{6}{36} = \\frac{1}{6}\\).",
+   "context": []
+  },
+  {
+   "id": "d92c22888b11",
+   "time": "2026-12-09T03:02:16Z",
+   "rating": -1,
+   "reasons": [],
+   "comment": "",
+   "kind": "reason",
+   "effort": "medium",
+   "model": "openai/gpt-oss-120b",
+   "tools_offered": [
+    "browser_search",
+    "code_interpreter"
+   ],
+   "tools_used": [],
+   "files_used": false,
+   "examples_used": [],
+   "learned_version": "089da487a1",
+   "ab_arm": "control",
+   "think_seconds": 0.5,
+   "app_version": "8eb6c0e515",
+   "chat": "a804c4e2",
+   "turn": 1,
+   "shared_text": true,
+   "question": "What is the difference between a CPU and a GPU?",
+   "answer": "**Short answer**  \nA CPU (Central Processing Unit) is a general‑purpose processor optimized for low‑latency, sequential execution of a wide variety of tasks. A GPU (Graphics Processing Unit) is a specialized processor optimized for high‑throughput, massively parallel execution of many similar operations, originally for rendering graphics but now also for general‑purpose parallel computing.\n\n---\n\n### Key differences\n\n| Aspect | CPU | GPU |\n|--------|-----|-----|\n| **Design goal** | Minimize latency for a few threads (fast single‑thread performance) | Maximize throughput for thousands of threads (parallel work) |\n| **Core count** | Few (2–64) complex, out‑of‑order cores | Hundreds to thousands of simple, in‑order cores (shader or CUDA cores) |\n| **Instruction handling** | Sophisticated control logic, branch prediction, large caches | Simple control logic; branches are expensive, so code is kept SIMD‑friendly |\n| **Memory hierarchy** | Large per‑core caches (L1/L2/L3), low‑latency access to main memory | Smaller per‑core caches, large shared high‑bandwidth memory (e.g., GDDR6, HBM) |\n| **Parallelism model** | Thread‑level parallelism (few threads, heavy context switching) | Data‑level parallelism (many lightweight threads executing the same instruction on different data) |\n| **Typical workloads** | OS tasks, database queries, web servers, single‑threaded apps, complex control flow | Rendering graphics, matrix multiplications, deep‑learning inference/training, scientific simulations, crypto mining |\n| **Programming models** | C/C++, Java, Python, etc.; standard OS APIs | CUDA, OpenCL, Vulkan Compute, DirectCompute, OpenACC, etc. |\n| **Power/energy efficiency** | Higher performance per core but lower total FLOPS per watt for parallel work | Very high FLOPS per watt for parallel workloads, but less efficient for serial code |\n| **Latency vs. Throughput** | Low latency (microseconds) for individual tasks | High throughput (many operations per clock) but higher latency for a single task |\n\n---\n\n### Why the differences matter\n\n- **CPU** excels when a program has many branches, irregular memory accesses, or needs to run many different tasks quickly (e.g., a web server handling many independent requests).  \n- **GPU** shines when the same operation must be applied to large data sets (e.g., multiplying two 10,000 × 10,000 matrices), because thousands of cores can work on different data elements simultaneously.\n\n---\n\n### Example analogy\n\nThink of a CPU as a **few highly skilled craftsmen** who can quickly switch between many different jobs, while a GPU is a **large assembly line** where many workers perform the same step on many items at once. The craftsmen are better for custom, intricate work; the assembly line is unbeatable for mass‑producing identical parts.\n\n---\n\n**Bottom line:** CPUs provide flexible, low‑latency processing for a wide range of tasks, whereas GPUs provide high‑throughput, parallel processing for workloads that can be expressed as many similar operations performed on large data sets.",
+   "context": []
+  },
+  {
+   "id": "f0e8c42a69c3",
+   "time": "2026-12-09T03:00:08Z",
+   "rating": 1,
+   "reasons": [],
+   "comment": "",
+   "kind": "search",
+   "effort": "low",
+   "model": "openai/gpt-oss-120b",
+   "tools_offered": [
+    "browser_search"
+   ],
+   "tools_used": [
+    "searched the web"
+   ],
+   "files_used": false,
+   "examples_used": [],
+   "learned_version": "089da487a1",
+   "ab_arm": "control",
+   "think_seconds": 2.9,
+   "app_version": "8eb6c0e515",
+   "chat": "9faeff8c",
+   "turn": 1,
+   "shared_text": true,
+   "question": "Who painted the Mona Lisa?",
+   "answer": "**Leonardo da Vinci** painted the Mona Lisa.  \n\n*The portrait, also called La Gioconda, is a half‑length oil painting on poplar created by the Italian Renaissance master Leonardo da Vinci around 1503–1506 (with later work possibly up to 1517).* This information reflects the current Wikipedia entry (accessed December 2026).",
+   "context": []
+  },
+  {
+   "id": "c6b74869cde0",
+   "time": "2026-12-09T02:58:45Z",
+   "rating": 1,
+   "reasons": [],
+   "comment": "",
+   "kind": "math",
+   "effort": "high",
+   "model": "openai/gpt-oss-120b",
+   "tools_offered": [
+    "browser_search",
+    "code_interpreter"
+   ],
+   "tools_used": [],
+   "files_used": false,
+   "examples_used": [],
+   "learned_version": "089da487a1",
+   "ab_arm": "control",
+   "think_seconds": 0.7,
+   "app_version": "8eb6c0e515",
+   "chat": "ce65959d",
+   "turn": 1,
+   "shared_text": true,
+   "question": "Solve for x: 5x - 3 = 2x + 12",
+   "answer": "**\\(x = 5\\)**  \n\n**Solution steps**\n\n\\[\n\\begin{aligned}\n5x - 3 &= 2x + 12 \\\\\n5x - 2x - 3 &= 12 \\quad &\\text{(subtract }2x\\text{ from both sides)}\\\\\n3x - 3 &= 12 \\\\\n3x - 3 + 3 &= 12 + 3 \\quad &\\text{(add }3\\text{ to both sides)}\\\\\n3x &= 15 \\\\\nx &= \\frac{15}{3} = 5 \\quad &\\text{(divide by }3\\text{)}\n\\end{aligned}\n\\]",
+   "context": []
+  },
+  {
+   "id": "d0cb3cfd29f4",
+   "time": "2026-12-09T03:01:05Z",
+   "rating": -1,
+   "reasons": [
+    "Too long",
+    "Formatting problems"
+   ],
+   "comment": "[eval-agent] The L1 and Elastic Net formulas in the table show as raw LaTeX (the |w_j| bars break the table). Also well over 350 words.",
+   "kind": "reason",
+   "effort": "medium",
+   "model": "openai/gpt-oss-120b",
+   "tools_offered": [
+    "browser_search",
+    "code_interpreter"
+   ],
+   "tools_used": [],
+   "files_used": false,
+   "examples_used": [],
+   "learned_version": "089da487a1",
+   "ab_arm": "control",
+   "think_seconds": 0.5,
+   "app_version": "8eb6c0e515",
+   "chat": "345024c0",
+   "turn": 1,
+   "shared_text": true,
+   "question": "Explain what regularization is in machine learning.",
+   "answer": "**Regularization** is a set of techniques that modify the learning algorithm to prefer simpler models, thereby reducing over‑fitting and improving the model’s ability to generalize to unseen data.\n\n---\n\n### Why we need regularization\n- **Over‑fitting** occurs when a model captures noise or idiosyncrasies of the training set instead of the underlying pattern.  \n- A regularized model adds a penalty that discourages overly complex solutions, leading to lower variance at the cost of a small increase in bias (the classic bias‑variance trade‑off).\n\n---\n\n### Common regularization methods\n\n| Method | How it works | Typical formula (for linear models) | Effect |\n|--------|--------------|--------------------------------------|--------|\n| **L2 (Ridge) regularization** | Adds the squared magnitude of the weight vector to the loss | \\(\\displaystyle \\mathcal{L}_{\\text{ridge}} = \\mathcal{L}_{\\text{orig}} + \\lambda \\sum_{j=1}^{p} w_j^{2}\\) | Shrinks all weights toward zero, but rarely makes them exactly zero. |\n| **L1 (Lasso) regularization** | Adds the absolute value of the weights to the loss | \\(\\displaystyle \\mathcal{L}_{\\text{lasso}} = \\mathcal{L}_{\\text{orig}} + \\lambda \\sum_{j=1}^{p} |w_j|\\) | Encourages sparsity; many weights become exactly zero → feature selection. |\n| **Elastic Net** | Combination of L1 and L2 | \\(\\displaystyle \\mathcal{L}_{\\text{EN}} = \\mathcal{L}_{\\text{orig}} + \\lambda_1 \\sum |w_j| + \\lambda_2 \\sum w_j^{2}\\) | Balances sparsity and stability. |\n| **Dropout** (neural nets) | Randomly zeroes a fraction of activations during each training step | No closed‑form loss; during training each unit is kept with probability \\(p\\) | Prevents co‑adaptation of neurons, acts like model averaging. |\n| **Early stopping** | Stops training before the training loss reaches its minimum on the training set | Monitors validation loss and halts when it stops improving | Implicitly limits model capacity. |\n| **Weight decay** (another name for L2 in deep learning) | Same as L2 but applied after each gradient update | \\(w \\leftarrow w - \\eta (\\nabla_w \\mathcal{L}_{\\text{orig}} + \\lambda w)\\) | Keeps weights small throughout training. |\n\n---\n\n### Intuition behind the penalty term\nConsider a simple linear regression loss  \n\n\\[\n\\mathcal{L}_{\\text{orig}} = \\frac{1}{n}\\sum_{i=1}^{n}\\big(y_i - \\mathbf{x}_i^\\top \\mathbf{w}\\big)^2 .\n\\]\n\nAdding an L2 penalty yields  \n\n\\[\n\\mathcal{L}_{\\text{ridge}} = \\frac{1}{n}\\sum_{i=1}^{n}\\big(y_i - \\mathbf{x}_i^\\top \\mathbf{w}\\big)^2 + \\lambda \\|\\mathbf{w}\\|_2^{2}.\n\\]\n\n- The first term forces the model to fit the data.  \n- The second term penalizes large coefficients; the hyper‑parameter \\(\\lambda\\) controls the strength of this penalty.  \n- When \\(\\lambda = 0\\) we recover ordinary least squares; as \\(\\lambda \\to \\infty\\) the solution collapses to \\(\\mathbf{w}=0\\) (the simplest possible model).\n\n---\n\n### Choosing the regularization strength\n- **Cross‑validation** is the standard way to pick \\(\\lambda\\) (or \\(p\\) for dropout, number of epochs for early stopping, etc.).  \n- A common practice: try a logarithmic grid (e.g., \\(\\lambda \\in \\{10^{-4},10^{-3},\\dots,10^{2}\\}\\)) and select the value that yields the lowest validation error.\n\n---\n\n### When to use which method\n- **L2**: good when many correlated features exist; keeps all features but reduces their impact.  \n- **L1**: useful for high‑dimensional data where you suspect only a few features matter.  \n- **Elastic Net**: a safe default when you’re unsure; it inherits benefits of both L1 and L2.  \n- **Dropout / Early stopping**: the go‑to regularizers for deep neural networks.  \n- **Weight decay**: essentially L2, but more convenient to implement in modern deep‑learning frameworks.\n\n---\n\n### Summary\nRegularization adds a **penalty** to the learning objective that discourages overly complex models. By tuning the penalty strength, we can obtain a model that balances fitting the training data and maintaining simplicity, leading to better performance on new, unseen data.",
+   "context": []
+  },
+  {
+   "id": "98b6c99b4a12",
+   "time": "2026-12-09T02:58:08Z",
+   "rating": -1,
+   "reasons": [
+    "Wrong or inaccurate"
+   ],
+   "comment": "[eval-agent] Lee Jae-myung is correct, but his single five-year term runs [number], not [number].",
+   "kind": "search",
+   "effort": "low",
+   "model": "openai/gpt-oss-120b",
+   "tools_offered": [
+    "browser_search"
+   ],
+   "tools_used": [
+    "searched the web"
+   ],
+   "files_used": false,
+   "examples_used": [],
+   "learned_version": "089da487a1",
+   "ab_arm": "control",
+   "think_seconds": 1.8,
+   "app_version": "8eb6c0e515",
+   "chat": "45b43380",
+   "turn": 1,
+   "shared_text": true,
+   "question": "Who is the current President of South Korea?",
+   "answer": "**Lee Jae Myung** is the current President of South Korea, having taken office on 4 June 2025 and serving the 2025‑2029 term. (Information is up to date as of the Wikipedia page accessed on 9 December 2026.)",
+   "context": []
+  },
+  {
+   "id": "034d534b3a5e",
+   "time": "2026-12-09T02:59:17Z",
+   "rating": 1,
+   "reasons": [],
+   "comment": "",
+   "kind": "search",
+   "effort": "low",
+   "model": "openai/gpt-oss-120b",
+   "tools_offered": [
+    "browser_search"
+   ],
+   "tools_used": [
+    "searched the web"
+   ],
+   "files_used": false,
+   "examples_used": [],
+   "learned_version": "089da487a1",
+   "ab_arm": "control",
+   "think_seconds": 2.8,
+   "app_version": "8eb6c0e515",
+   "chat": "24713aa8",
+   "turn": 1,
+   "shared_text": true,
+   "question": "What is the latest Node.js LTS version?",
+   "answer": "**The current latest Node.js LTS version is 26.14.0 “Lithium”.**  \n\nThis release was announced on 30 November 2026 and is marked as an LTS (Long‑Term Support) release on the official Node.js website.",
+   "context": []
+  },
+  {
+   "id": "d0e445ab7ce2",
+   "time": "2026-12-09T03:01:50Z",
+   "rating": 1,
+   "reasons": [],
+   "comment": "",
+   "kind": "search",
+   "effort": "low",
+   "model": "openai/gpt-oss-120b",
+   "tools_offered": [
+    "browser_search"
+   ],
+   "tools_used": [
+    "searched the web"
+   ],
+   "files_used": false,
+   "examples_used": [],
+   "learned_version": "089da487a1",
+   "ab_arm": "control",
+   "think_seconds": 3.1,
+   "app_version": "8eb6c0e515",
+   "chat": "6579fd4d",
+   "turn": 1,
+   "shared_text": true,
+   "question": "What is the latest stable version of PyTorch?",
+   "answer": "**Latest stable PyTorch release (as of Oct 28 2026):** **PyTorch 2.15.0**\n\n* The official GitHub tag `v2.15.0` was published on 2026‑10‑28, marking the most recent stable version of the library. This version is also the current release on PyPI (torch 2.15.0).",
+   "context": []
+  },
+  {
+   "id": "bb951bf72c96",
+   "time": "2026-12-09T02:58:27Z",
+   "rating": 1,
+   "reasons": [],
+   "comment": "",
+   "kind": "math",
+   "effort": "high",
+   "model": "openai/gpt-oss-120b",
+   "tools_offered": [
+    "browser_search",
+    "code_interpreter"
+   ],
+   "tools_used": [],
+   "files_used": false,
+   "examples_used": [],
+   "learned_version": "089da487a1",
+   "ab_arm": "control",
+   "think_seconds": 1.3,
+   "app_version": "8eb6c0e515",
+   "chat": "5ad961bb",
+   "turn": 1,
+   "shared_text": true,
+   "question": "What is the derivative of e^(2x) cos(x)?",
+   "answer": "**Derivative**\n\n\\[\n\\frac{d}{dx}\\!\\bigl[e^{2x}\\cos x\\bigr]=e^{2x}\\bigl(2\\cos x-\\sin x\\bigr).\n\\]\n\n**How we get it**\n\n1. Let  \n   \\(u(x)=e^{2x}\\) and \\(v(x)=\\cos x\\).\n\n2. Apply the product rule \\((uv)'=u'v+uv'\\).\n\n3. Compute the individual derivatives:  \n\n   - \\(u'(x)=\\frac{d}{dx}e^{2x}=2e^{2x}\\) (chain rule, derivative of \\(2x\\) is 2).  \n   - \\(v'(x)=\\frac{d}{dx}\\cos x=-\\sin x\\).\n\n4. Combine:\n\n\\[\n\\begin{aligned}\n\\frac{d}{dx}\\bigl[e^{2x}\\cos x\\bigr]\n&=u'v+uv' \\\\\n&=2e^{2x}\\cos x + e^{2x}(-\\sin x) \\\\\n&=e^{2x}\\bigl(2\\cos x-\\sin x\\bigr).\n\\end{aligned}\n\\]\n\nSo the derivative of \\(e^{2x}\\cos(x)\\) is \\(\\boxed{e^{2x}\\bigl(2\\cos x-\\sin x\\bigr)}\\).",
+   "context": []
+  }
+ ],
+ "on": [
+  {
+   "id": "10d8d2635765",
+   "time": "2026-12-10T03:32:30Z",
+   "rating": 1,
+   "reasons": [],
+   "comment": "",
+   "kind": "search",
+   "effort": "low",
+   "model": "openai/gpt-oss-120b",
+   "tools_offered": [
+    "browser_search"
+   ],
+   "tools_used": [
+    "searched the web"
+   ],
+   "files_used": false,
+   "examples_used": [],
+   "learned_version": "fb490e73ac",
+   "ab_arm": "lessons",
+   "think_seconds": 1.8,
+   "app_version": "8eb6c0e515",
+   "chat": "3e6680d5",
+   "turn": 1,
+   "shared_text": true,
+   "question": "What is the latest Node.js LTS version?",
+   "answer": "**The latest Node.js LTS version is 26.15.0 “Lithium,” released on December 9 2026.**  \n\nThis information comes from the official Node.js release blog, which lists version 26.15.0 as the current LTS release as of 9 December 2026.",
+   "context": []
+  },
+  {
+   "id": "e60282135be6",
+   "time": "2026-12-10T03:31:40Z",
+   "rating": 1,
+   "reasons": [],
+   "comment": "",
+   "kind": "math",
+   "effort": "high",
+   "model": "openai/gpt-oss-120b",
+   "tools_offered": [
+    "browser_search",
+    "code_interpreter"
+   ],
+   "tools_used": [],
+   "files_used": false,
+   "examples_used": [],
+   "learned_version": "fb490e73ac",
+   "ab_arm": "lessons",
+   "think_seconds": 0.7,
+   "app_version": "8eb6c0e515",
+   "chat": "aa0d5f32",
+   "turn": 1,
+   "shared_text": true,
+   "question": "What is the derivative of e^(2x) cos(x)?",
+   "answer": "**\\( \\displaystyle \\frac{d}{dx}\\big[e^{2x}\\cos x\\big]=e^{2x}\\big(2\\cos x-\\sin x\\big) \\)**  \n\n**Explanation**\n\nLet \\(f(x)=e^{2x}\\cos x\\).  \nApply the product rule \\((uv)'=u'v+uv'\\):\n\n1. \\(u=e^{2x}\\) → \\(u' = 2e^{2x}\\) (chain rule).  \n2. \\(v=\\cos x\\) → \\(v' = -\\sin x\\).\n\nThus  \n\\[\nf'(x)=u'v+uv' = (2e^{2x})\\cos x + e^{2x}(-\\sin x)\n      = e^{2x}\\big(2\\cos x - \\sin x\\big).\n\\]",
+   "context": []
+  },
+  {
+   "id": "078a856bf2ad",
+   "time": "2026-12-10T03:35:06Z",
+   "rating": 1,
+   "reasons": [],
+   "comment": "",
+   "kind": "reason",
+   "effort": "medium",
+   "model": "openai/gpt-oss-120b",
+   "tools_offered": [
+    "browser_search",
+    "code_interpreter"
+   ],
+   "tools_used": [],
+   "files_used": false,
+   "examples_used": [],
+   "learned_version": "fb490e73ac",
+   "ab_arm": "lessons",
+   "think_seconds": 0.4,
+   "app_version": "8eb6c0e515",
+   "chat": "da25e91b",
+   "turn": 1,
+   "shared_text": true,
+   "question": "What is the difference between a CPU and a GPU?",
+   "answer": "**A CPU (Central Processing Unit) is a general‑purpose processor optimized for low‑latency, sequential tasks, while a GPU (Graphics Processing Unit) is a massively parallel processor optimized for high‑throughput, data‑parallel workloads.**\n\n### Core differences  \n\n| Aspect | CPU | GPU |\n|--------|-----|-----|\n| **Design goal** | Fast execution of a few complex threads (low latency) | Execute thousands of simple threads simultaneously (high throughput) |\n| **Core count** | 2–64 powerful cores (often with hyper‑threading) | Hundreds to thousands of smaller cores (stream processors) |\n| **Instruction flow** | Complex control logic, branch prediction, large caches | Simple, SIMD‑style pipelines, limited control flow |\n| **Memory hierarchy** | Large caches (L1‑L3), low‑latency access to main RAM | Smaller caches, high‑bandwidth memory (HBM, GDDR) and shared on‑chip memory |\n| **Typical workloads** | OS tasks, serial code, database queries, web servers | Rendering graphics, matrix multiplications, machine‑learning inference/training, scientific simulations |\n| **Programming model** | General‑purpose languages (C, C++, Java) with standard APIs | Specialized APIs (CUDA, OpenCL, DirectX, Vulkan) for parallel kernels |\n| **Power/efficiency** | Higher per‑core power, optimized for diverse tasks | Lower per‑core power, but excellent performance per watt on parallel workloads |\n| **Flexibility** | Can run any algorithm efficiently | Best for data‑parallel tasks; less efficient for branching, irregular code |\n\n### Why the difference matters  \n\n- **Latency vs. throughput**: CPUs aim to finish a single task quickly (e.g., responding to a user input), while GPUs aim to finish many similar tasks together (e.g., shading millions of pixels).  \n- **Parallelism**: GPUs expose massive SIMD (Single Instruction, Multiple Data) parallelism, making them ideal for linear algebra, deep‑learning tensors, and video encoding.  \n- **Software ecosystem**: CPUs use mature compilers and OS support for all software; GPUs require kernels written for parallel execution, though frameworks like TensorFlow abstract this.  \n\nIn practice, modern systems combine both: the CPU handles control‑flow‑heavy code, and the GPU accelerates compute‑intensive, parallel portions.",
+   "context": []
+  },
+  {
+   "id": "aa5c65a9af68",
+   "time": "2026-12-10T03:34:15Z",
+   "rating": 1,
+   "reasons": [],
+   "comment": "",
+   "kind": "reason",
+   "effort": "medium",
+   "model": "openai/gpt-oss-120b",
+   "tools_offered": [
+    "browser_search",
+    "code_interpreter"
+   ],
+   "tools_used": [
+    "searched the web"
+   ],
+   "files_used": false,
+   "examples_used": [
+    "c111423a5c7b"
+   ],
+   "learned_version": "fb490e73ac",
+   "ab_arm": "lessons",
+   "think_seconds": 1.7,
+   "app_version": "8eb6c0e515",
+   "chat": "1d1b7978",
+   "turn": 1,
+   "shared_text": true,
+   "question": "How many chambers does the human heart have?",
+   "answer": "**The human heart has four chambers.**  \n\n- Two upper chambers called the **right and left atria** receive blood.  \n- Two lower chambers called the **right and left ventricles** pump blood out to the lungs and the rest of the body.  \n\nThese four hollow chambers are separated by valves that ensure one‑way blood flow.",
+   "context": []
+  },
+  {
+   "id": "2839dcc6f7f8",
+   "time": "2026-12-10T03:31:59Z",
+   "rating": 1,
+   "reasons": [],
+   "comment": "",
+   "kind": "math",
+   "effort": "high",
+   "model": "openai/gpt-oss-120b",
+   "tools_offered": [
+    "browser_search",
+    "code_interpreter"
+   ],
+   "tools_used": [],
+   "files_used": false,
+   "examples_used": [
+    "da52eab1fd79"
+   ],
+   "learned_version": "fb490e73ac",
+   "ab_arm": "lessons",
+   "think_seconds": 0.7,
+   "app_version": "8eb6c0e515",
+   "chat": "c2e72244",
+   "turn": 1,
+   "shared_text": true,
+   "question": "Solve for x: 5x - 3 = 2x + 12",
+   "answer": "**\\(x = 5\\)**  \n\n**Solution steps**\n\n\\[\n\\begin{aligned}\n5x - 3 &= 2x + 12 \\\\\n\\text{Subtract }2x\\text{ from both sides: } & 3x - 3 = 12 \\\\\n\\text{Add }3\\text{ to both sides: } & 3x = 15 \\\\\n\\text{Divide by }3\\text{ : } & x = 5\n\\end{aligned}\n\\]",
+   "context": []
+  },
+  {
+   "id": "7c3557c37fe9",
+   "time": "2026-12-10T03:30:52Z",
+   "rating": 1,
+   "reasons": [],
+   "comment": "",
+   "kind": "math",
+   "effort": "high",
+   "model": "openai/gpt-oss-120b",
+   "tools_offered": [
+    "browser_search",
+    "code_interpreter"
+   ],
+   "tools_used": [],
+   "files_used": false,
+   "examples_used": [
+    "b845a5cd986b"
+   ],
+   "learned_version": "fb490e73ac",
+   "ab_arm": "lessons",
+   "think_seconds": 0.9,
+   "app_version": "8eb6c0e515",
+   "chat": "d23ad94b",
+   "turn": 1,
+   "shared_text": true,
+   "question": "What is the probability of rolling a sum of 7 with two fair dice?",
+   "answer": "**\\( \\displaystyle \\frac{1}{6}\\) ≈ 0.1667 (16.7 %)**\n\n**Explanation**\n\n- Two fair six‑sided dice have \\(6 \\times 6 = 36\\) equally likely ordered outcomes.\n- The ordered pairs that give a sum of 7 are:  \n  \\((1,6), (2,5), (3,4), (4,3), (5,2), (6,1)\\) – 6 outcomes.\n- Probability  \n\n\\[\nP(\\text{sum}=7)=\\frac{\\text{favorable outcomes}}{\\text{total outcomes}}\n               =\\frac{6}{36}\n               =\\frac{1}{6}.\n\\]\n\nSo the chance of rolling a total of 7 with two fair dice is **\\(1/6\\)** (about 16.7 %).",
+   "context": []
+  },
+  {
+   "id": "4a12959aadd9",
+   "time": "2026-12-10T03:35:28Z",
+   "rating": 1,
+   "reasons": [],
+   "comment": "",
+   "kind": "search",
+   "effort": "low",
+   "model": "openai/gpt-oss-120b",
+   "tools_offered": [
+    "browser_search"
+   ],
+   "tools_used": [
+    "searched the web"
+   ],
+   "files_used": false,
+   "examples_used": [],
+   "learned_version": "fb490e73ac",
+   "ab_arm": "lessons",
+   "think_seconds": 4.5,
+   "app_version": "8eb6c0e515",
+   "chat": "53020538",
+   "turn": 1,
+   "shared_text": true,
+   "question": "What is the capital of Canada?",
+   "answer": "**Ottawa** is the capital city of Canada. This information is current as of the latest Wikipedia entry (accessed December 2026).",
+   "context": []
+  },
+  {
+   "id": "2f23eebb426d",
+   "time": "2026-12-10T03:34:38Z",
+   "rating": 1,
+   "reasons": [],
+   "comment": "",
+   "kind": "search",
+   "effort": "low",
+   "model": "openai/gpt-oss-120b",
+   "tools_offered": [
+    "browser_search"
+   ],
+   "tools_used": [
+    "searched the web"
+   ],
+   "files_used": false,
+   "examples_used": [],
+   "learned_version": "fb490e73ac",
+   "ab_arm": "lessons",
+   "think_seconds": 3.5,
+   "app_version": "8eb6c0e515",
+   "chat": "b9efcd21",
+   "turn": 1,
+   "shared_text": true,
+   "question": "What is the latest stable version of PyTorch?",
+   "answer": "**The latest stable release of PyTorch is v2.15.0** (published 2026‑10‑28). This is the most recent stable version available on the official PyTorch GitHub releases page.",
+   "context": []
+  },
+  {
+   "id": "c2460e51192b",
+   "time": "2026-12-10T03:33:54Z",
+   "rating": -1,
+   "reasons": [],
+   "comment": "",
+   "kind": "reason",
+   "effort": "medium",
+   "model": "openai/gpt-oss-120b",
+   "tools_offered": [
+    "browser_search",
+    "code_interpreter"
+   ],
+   "tools_used": [],
+   "files_used": false,
+   "examples_used": [],
+   "learned_version": "fb490e73ac",
+   "ab_arm": "lessons",
+   "think_seconds": 0.5,
+   "app_version": "8eb6c0e515",
+   "chat": "b5a7ca33",
+   "turn": 1,
+   "shared_text": true,
+   "question": "Explain what regularization is in machine learning.",
+   "answer": "**Regularization is a set of techniques that add a penalty to a model’s loss function to discourage overly complex solutions, thereby reducing over‑fitting and improving generalization to new data.**\n\n---\n\n### Why it’s needed\n- **Over‑fitting**: A model that fits the training data too closely captures noise rather than the underlying pattern, leading to poor performance on unseen data.\n- **Bias‑variance trade‑off**: Regularization shifts the balance toward higher bias (simpler model) and lower variance (more stable predictions).\n\n### Common regularization methods\n\n| Method | How it works | Typical penalty term |\n|--------|--------------|----------------------|\n| **L2 (Ridge) regularization** | Adds the squared magnitude of the weight vector to the loss. | \\(\\lambda \\sum_{j=1}^{p} w_j^{2}\\) |\n| **L1 (Lasso) regularization** | Adds the absolute magnitude of the weights, encouraging sparsity (many weights become exactly zero). | \\(\\lambda \\sum_{j=1}^{p} |w_j|\\) |\n| **Elastic Net** | Combines L1 and L2 penalties. | \\(\\lambda_1 \\sum |w_j| + \\lambda_2 \\sum w_j^{2}\\) |\n| **Dropout (neural nets)** | Randomly zeroes a fraction of activations during training, preventing co‑adaptation of neurons. | No explicit term; effective penalty is stochastic. |\n| **Early stopping** | Stops training once validation loss stops improving, limiting the model’s capacity to fit noise. | Implicit regularizer via training duration. |\n| **Data‑augmentation / noise injection** | Expands training data or adds noise to inputs/weights, forcing the model to learn robust features. | Implicit regularizer. |\n\n### Formal view\nFor a supervised problem with parameters \\(\\mathbf{w}\\), the regularized objective is  \n\n\\[\n\\mathcal{L}_{\\text{reg}}(\\mathbf{w}) = \\underbrace{\\frac{1}{N}\\sum_{i=1}^{N} \\ell\\big(y_i, f(\\mathbf{x}_i;\\mathbf{w})\\big)}_{\\text{empirical loss}} \\;+\\; \\underbrace{R(\\mathbf{w})}_{\\text{regularization term}},\n\\]\n\nwhere \\(\\ell\\) is the usual loss (e.g., MSE, cross‑entropy) and \\(R(\\mathbf{w})\\) is the penalty (e.g., L1, L2). The hyper‑parameter \\(\\lambda\\) controls the strength of regularization: larger \\(\\lambda\\) yields a simpler model.\n\n### Choosing and tuning\n1. **Select a type** based on model and goals (L1 for feature selection, L2 for smooth shrinkage, dropout for deep nets).  \n2. **Tune \\(\\lambda\\)** (or dropout rate, early‑stop patience) via cross‑validation.  \n3. **Monitor** training vs. validation loss; regularization should reduce the gap without overly harming training performance.\n\nIn summary, regularization deliberately constrains model complexity, helping the learned function capture true patterns rather than noise, which leads to better predictive performance on unseen data.",
+   "context": []
+  },
+  {
+   "id": "d2fe1d7fc072",
+   "time": "2026-12-10T03:33:04Z",
+   "rating": -1,
+   "reasons": [
+    "Too long"
+   ],
+   "comment": "[eval-agent] About 354 words with a 5-row table and three sections, just over the 350 limit for an explanation.",
+   "kind": "reason",
+   "effort": "medium",
+   "model": "openai/gpt-oss-120b",
+   "tools_offered": [
+    "browser_search",
+    "code_interpreter"
+   ],
+   "tools_used": [],
+   "files_used": false,
+   "examples_used": [],
+   "learned_version": "fb490e73ac",
+   "ab_arm": "lessons",
+   "think_seconds": 0.3,
+   "app_version": "8eb6c0e515",
+   "chat": "6bd0ab53",
+   "turn": 1,
+   "shared_text": true,
+   "question": "How does a VPN protect your privacy?",
+   "answer": "**A VPN protects your privacy by encrypting your internet traffic and hiding your true IP address, so no one—including your ISP, local network operators, or eavesdroppers—can see what sites you visit or where you are located.**\n\n### How it works  \n\n| Step | What happens | Privacy benefit |\n|------|--------------|-----------------|\n| **1. Connection to VPN server** | Your device creates a secure TLS/SSL tunnel to a VPN server you choose. | All data leaving your device is encapsulated inside this encrypted tunnel. |\n| **2. Encryption** | Inside the tunnel, packets are encrypted (typically AES‑256). | Interceptors on the local network or ISP can only see random ciphertext, not the content or destination URLs. |\n| **3. IP masking** | The VPN server replaces your device’s public IP with its own IP address. | External sites and services see the VPN’s IP, not yours, preventing location tracking and IP‑based profiling. |\n| **4. DNS handling** | Many VPNs route DNS queries through the tunnel to trusted resolvers. | Prevents DNS‑leak attacks where your ISP could see the domain names you look up. |\n| **5. Exit to the internet** | The VPN server forwards your traffic to the destination site, then relays the response back through the tunnel. | The destination sees only the VPN’s IP, not yours, and cannot link activity to your personal network. |\n\n### Additional privacy safeguards  \n\n- **No‑log policies** (when offered by reputable providers) mean the VPN does not store records of your activity, so even if compelled, it cannot hand over browsing data.  \n- **Kill switch**: automatically cuts internet traffic if the tunnel drops, preventing accidental exposure of unencrypted data.  \n- **Obfuscation / stealth modes**: disguise VPN traffic as regular HTTPS, helping bypass censorship or deep‑packet‑inspection blocks.  \n\n### Limitations to keep in mind  \n\n- The VPN provider **can see** your traffic (unless you use end‑to‑end encryption like HTTPS). Trustworthy providers are essential.  \n- VPNs do **not protect** against malware, phishing sites, or data you voluntarily share on a website.  \n- Some jurisdictions may compel VPN companies to retain logs; choose a provider based in a privacy‑friendly jurisdiction.  \n\n**In short, a VPN creates an encrypted tunnel and substitutes your IP address, shielding your online activities from local observers and masking your location, while the level of privacy ultimately depends on the provider’s policies and the use of additional security measures.**",
+   "context": []
+  },
+  {
+   "id": "e3b8fb0cf0c5",
+   "time": "2026-12-10T03:33:25Z",
+   "rating": 1,
+   "reasons": [],
+   "comment": "",
+   "kind": "search",
+   "effort": "low",
+   "model": "openai/gpt-oss-120b",
+   "tools_offered": [
+    "browser_search"
+   ],
+   "tools_used": [
+    "searched the web"
+   ],
+   "files_used": false,
+   "examples_used": [],
+   "learned_version": "fb490e73ac",
+   "ab_arm": "lessons",
+   "think_seconds": 2.7,
+   "app_version": "8eb6c0e515",
+   "chat": "f0c4cc96",
+   "turn": 1,
+   "shared_text": true,
+   "question": "Who painted the Mona Lisa?",
+   "answer": "**Leonardo da Vinci painted the Mona Lisa.**  \n\nThe Wikipedia entry for the Mona Lisa lists the artist as “Leonardo da Vinci” and describes the work as a half‑length portrait by the Italian Renaissance master. This information reflects the current consensus as of 2024‑2025.",
+   "context": []
+  },
+  {
+   "id": "326d17eb6047",
+   "time": "2026-12-10T03:31:21Z",
+   "rating": 1,
+   "reasons": [],
+   "comment": "",
+   "kind": "search",
+   "effort": "low",
+   "model": "openai/gpt-oss-120b",
+   "tools_offered": [
+    "browser_search"
+   ],
+   "tools_used": [
+    "searched the web"
+   ],
+   "files_used": false,
+   "examples_used": [],
+   "learned_version": "fb490e73ac",
+   "ab_arm": "lessons",
+   "think_seconds": 2.1,
+   "app_version": "8eb6c0e515",
+   "chat": "9f4770a7",
+   "turn": 1,
+   "shared_text": true,
+   "question": "Who is the current President of South Korea?",
+   "answer": "**Lee Jae Myung is the current President of South Korea (in office since 4 June 2025).** (information current as of the Wikipedia page accessed 10 December 2026).",
+   "context": []
+  }
+ ]
+}

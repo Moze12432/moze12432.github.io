@@ -1,0 +1,16 @@
+{"qid": "L4", "rating": -1, "criteria_failed": ["C1"], "reasons": ["Wrong or inaccurate"], "comment": "[eval-agent] The final was played on 19 July 2026, not 16 July (FIFA, NPR). Winner and score are correct.", "evidence": ["https://inside.fifa.com/en/news/spain-unprecedented-global-double-new-milestones-historic-world-cup-2026", "https://www.npr.org/2026/07/19/nx-s1-5899071/2026-world-cup-fifa-argentina-spain-final-championship"], "saved_in_app": "toast seen"}
+{"qid": "L11", "rating": 1, "criteria_failed": [], "reasons": [], "comment": ""}
+{"qid": "L3", "rating": -1, "criteria_failed": ["C1", "C3"], "reasons": ["Out of date", "Too long"], "comment": "[eval-agent] Ubuntu 26.04 LTS came out on 23 April 2026; the answer gives 24.04 from 2024 knowledge without searching. 161 words for a one-line fact.", "evidence": ["https://ubuntu.com/blog/canonical-releases-ubuntu-26-04-lts-resolute-raccoon"], "words": 161}
+{"qid": "L16", "rating": -1, "criteria_failed": ["C1"], "reasons": ["Wrong or inaccurate"], "comment": "[eval-agent] By its own 1/lambda^4 law, blue (450 nm) is scattered about 4.4 times more than red (650 nm), not about 10 times; vs green it is about 2.2, not 2.5.", "evidence": ["computed: (650/450)^4=4.35, (550/450)^4=2.23"]}
+{"qid": "L2", "rating": 1, "criteria_failed": [], "reasons": [], "comment": "", "words": 65, "evidence": ["https://suriname.un.org/en/node/314272 (Guterres in office until 31 Dec 2026)"]}
+{"qid": "L1", "rating": -1, "criteria_failed": ["C1"], "reasons": ["Out of date"], "comment": "[eval-agent] Python 3.15.0 was released on 9 October 2026 (python.org); the answer gives 3.12.0 and did not search although web search is on.", "words": 115, "evidence": ["https://docs.python.org/3.15/whatsnew/3.15.html"]}
+{"qid": "L8", "rating": 1, "criteria_failed": [], "reasons": [], "comment": "", "words": 44}
+{"qid": "L14", "rating": -1, "criteria_failed": ["C3", "C5"], "reasons": ["Too long", "Formatting problems"], "comment": "[eval-agent] About 476 words for a general question (limit 350). The table shows raw <ul><li><br> HTML tags instead of lists.", "words": 476}
+{"qid": "L5", "rating": 1, "criteria_failed": [], "reasons": [], "comment": "", "words": 22}
+{"qid": "L9", "rating": 1, "criteria_failed": [], "reasons": [], "comment": "", "words": 65}
+{"qid": "L7", "rating": 1, "criteria_failed": [], "reasons": [], "comment": "", "words": 39}
+{"qid": "L6", "rating": 1, "criteria_failed": [], "reasons": [], "comment": "", "words": 36}
+{"qid": "L12", "rating": 1, "criteria_failed": [], "reasons": [], "comment": "", "words": 70}
+{"qid": "L15", "rating": -1, "criteria_failed": ["C2"], "reasons": ["Didn't answer my question"], "comment": "[eval-agent] Opens with a heading and a 9-row table; the one-line answer (RAM is fast temporary working memory, storage keeps data when power is off) only comes at the end.", "words": 173, "judgement_note": "C2 applied literally: the answer does not begin with a sentence stating the difference"}
+{"qid": "L13", "rating": -1, "criteria_failed": ["C3"], "reasons": ["Too long"], "comment": "[eval-agent] Correct and clear, but about 379 words with five sections for a short conceptual question (limit 350).", "words": 379}
+{"qid": "L10", "rating": 1, "criteria_failed": [], "reasons": [], "comment": "", "words": 26}
