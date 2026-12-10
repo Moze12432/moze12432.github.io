@@ -1,0 +1,98 @@
+{
+ "A01": {
+  "qid": "T5",
+  "condition": "on"
+ },
+ "A02": {
+  "qid": "T4",
+  "condition": "on"
+ },
+ "A03": {
+  "qid": "T8",
+  "condition": "off"
+ },
+ "A04": {
+  "qid": "T7",
+  "condition": "on"
+ },
+ "A05": {
+  "qid": "T4",
+  "condition": "off"
+ },
+ "A06": {
+  "qid": "T6",
+  "condition": "off"
+ },
+ "A07": {
+  "qid": "T6",
+  "condition": "on"
+ },
+ "A08": {
+  "qid": "T9",
+  "condition": "off"
+ },
+ "A09": {
+  "qid": "T10",
+  "condition": "on"
+ },
+ "A10": {
+  "qid": "T12",
+  "condition": "off"
+ },
+ "A11": {
+  "qid": "T7",
+  "condition": "off"
+ },
+ "A12": {
+  "qid": "T5",
+  "condition": "off"
+ },
+ "A13": {
+  "qid": "T11",
+  "condition": "off"
+ },
+ "A14": {
+  "qid": "T9",
+  "condition": "on"
+ },
+ "A15": {
+  "qid": "T2",
+  "condition": "off"
+ },
+ "A16": {
+  "qid": "T1",
+  "condition": "on"
+ },
+ "A17": {
+  "qid": "T12",
+  "condition": "on"
+ },
+ "A18": {
+  "qid": "T2",
+  "condition": "on"
+ },
+ "A19": {
+  "qid": "T1",
+  "condition": "off"
+ },
+ "A20": {
+  "qid": "T10",
+  "condition": "off"
+ },
+ "A21": {
+  "qid": "T3",
+  "condition": "on"
+ },
+ "A22": {
+  "qid": "T8",
+  "condition": "on"
+ },
+ "A23": {
+  "qid": "T3",
+  "condition": "off"
+ },
+ "A24": {
+  "qid": "T11",
+  "condition": "on"
+ }
+}

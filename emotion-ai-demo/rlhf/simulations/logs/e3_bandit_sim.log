@@ -1,0 +1,6 @@
+clear  mozeai    regret@1000=  38.6  best-arm share=87.9%  never committed=1.8%  committed to wrong arm=0.5%
+clear  egreedy   regret@1000=  29.8  best-arm share=89.8%
+clear  thompson  regret@1000=  10.8  best-arm share=95.8%
+close  mozeai    regret@1000=  41.9  best-arm share=43.6%  never committed=76.3%  committed to wrong arm=3.8%
+close  egreedy   regret@1000=  24.2  best-arm share=62.4%
+close  thompson  regret@1000=  20.7  best-arm share=67.9%

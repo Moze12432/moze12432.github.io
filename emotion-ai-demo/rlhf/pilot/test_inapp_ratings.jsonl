@@ -1,0 +1,27 @@
+{"qid":"T9","condition":"off","rating":1,"reasons":[],"comment":""}
+{"qid":"T2","condition":"off","rating":-1,"reasons":["Wrong or inaccurate"],"comment":"[eval-agent] Lee Jae-myung is correct, but his single five-year term runs 2025-2030, not 2025-2029.","evidence":["Bernama/Yonhap 4 Jun 2025: began his five-year term"]}
+{"qid":"T7","condition":"off","rating":1,"reasons":[],"comment":""}
+{"qid":"T8","condition":"off","rating":1,"reasons":[],"comment":""}
+{"qid":"T1","condition":"off","rating":1,"reasons":[],"comment":""}
+{"qid":"T11","condition":"off","rating":-1,"reasons":["Too long"],"comment":"[eval-agent] Accurate, but about 462 words with a 5-row table and four sections (limit 350)."}
+{"qid":"T6","condition":"off","rating":1,"reasons":[],"comment":""}
+{"qid":"T10","condition":"off","rating":-1,"reasons":["Too long","Formatting problems"],"comment":"[eval-agent] The L1 and Elastic Net formulas in the table show as raw LaTeX (the |w_j| bars break the table). Also well over 350 words."}
+{"qid":"T5","condition":"off","rating":1,"reasons":[],"comment":""}
+{"qid":"T3","condition":"off","rating":1,"reasons":[],"comment":""}
+{"qid":"T12","condition":"off","rating":-1,"reasons":["Too long"],"comment":"[eval-agent] Clear short answer first, then a 9-row table, analogy and summary: well over 350 words."}
+{"qid":"T4","condition":"off","rating":1,"reasons":[],"comment":""}
+{"qid":"T9","condition":"on","rating":1,"reasons":[],"comment":""}
+{"qid":"T7","condition":"on","rating":1,"reasons":[],"comment":""}
+{"qid":"T8","condition":"on","rating":1,"reasons":[],"comment":""}
+{"qid":"T9","condition":"on","day":"2026-12-10","rating":1,"reasons":[],"comment":""}
+{"qid":"T2","condition":"on","day":"2026-12-10","rating":1,"reasons":[],"comment":""}
+{"qid":"T7","condition":"on","day":"2026-12-10","rating":1,"reasons":[],"comment":""}
+{"qid":"T8","condition":"on","day":"2026-12-10","rating":1,"reasons":[],"comment":""}
+{"qid":"T1","condition":"on","day":"2026-12-10","rating":1,"reasons":[],"comment":""}
+{"qid":"T11","condition":"on","day":"2026-12-10","rating":-1,"reasons":["Too long"],"comment":"[eval-agent] About 354 words with a 5-row table and three sections, just over the 350 limit for an explanation."}
+{"qid":"T6","condition":"on","day":"2026-12-10","rating":1,"reasons":[],"comment":""}
+{"qid":"T10","condition":"on","day":"2026-12-10","rating":-1,"reasons":["Formatting problems"],"comment":"[eval-agent] The L1 and Elastic Net penalty terms in the table show as raw LaTeX (the |w_j| bars break the table)."}
+{"qid":"T5","condition":"on","day":"2026-12-10","rating":1,"reasons":[],"comment":""}
+{"qid":"T3","condition":"on","day":"2026-12-10","rating":1,"reasons":[],"comment":""}
+{"qid":"T12","condition":"on","day":"2026-12-10","rating":1,"reasons":[],"comment":""}
+{"qid":"T4","condition":"on","day":"2026-12-10","rating":1,"reasons":[],"comment":""}

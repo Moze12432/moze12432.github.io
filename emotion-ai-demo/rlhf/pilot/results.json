@@ -1,0 +1,87 @@
+{
+ "n_pairs": 12,
+ "pass_off": 8,
+ "pass_on": 10,
+ "rate_off": 0.6666666666666666,
+ "rate_on": 0.8333333333333334,
+ "diff": 0.16666666666666674,
+ "ci95": [
+  -0.10508909242924896,
+  0.4204506570352829
+ ],
+ "discordant_off_fail_on_pass": 2,
+ "discordant_off_pass_on_fail": 0,
+ "mcnemar_exact_p": 0.5,
+ "criteria": {
+  "C1": {
+   "off": 11,
+   "on": 12
+  },
+  "C2": {
+   "off": 12,
+   "on": 12
+  },
+  "C3": {
+   "off": 9,
+   "on": 11
+  },
+  "C4": {
+   "off": 12,
+   "on": 12
+  },
+  "C5": {
+   "off": 11,
+   "on": 11
+  }
+ },
+ "per_question": {
+  "T1": {
+   "off": true,
+   "on": true
+  },
+  "T2": {
+   "off": false,
+   "on": true
+  },
+  "T3": {
+   "off": true,
+   "on": true
+  },
+  "T4": {
+   "off": true,
+   "on": true
+  },
+  "T5": {
+   "off": true,
+   "on": true
+  },
+  "T6": {
+   "off": true,
+   "on": true
+  },
+  "T7": {
+   "off": true,
+   "on": true
+  },
+  "T8": {
+   "off": true,
+   "on": true
+  },
+  "T9": {
+   "off": true,
+   "on": true
+  },
+  "T10": {
+   "off": false,
+   "on": false
+  },
+  "T11": {
+   "off": false,
+   "on": false
+  },
+  "T12": {
+   "off": false,
+   "on": true
+  }
+ }
+}

@@ -1,0 +1,4 @@
+Wilson 95% CI, 119/164               learn.py 0.652743, 0.788149           statsmodels 0.652744, 0.788148           match
+z-test p-value                       learn.py 7.67393e-05                  statsmodels 7.67393e-05                  match
+Newcombe 95% CI of the difference    learn.py 0.105653, 0.304994           statsmodels 0.105655, 0.304992           match
+ALL MATCH

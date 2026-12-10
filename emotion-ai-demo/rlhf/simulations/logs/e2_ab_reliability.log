@@ -1,0 +1,10 @@
+true effect   +0 pts | n per group   50 | judged significant   5.8% | 95% CI contains truth  94.2%
+true effect   +0 pts | n per group  170 | judged significant   5.5% | 95% CI contains truth  94.4%
+true effect   +0 pts | n per group  400 | judged significant   5.1% | 95% CI contains truth  95.0%
+true effect   +5 pts | n per group   50 | judged significant   8.3% | 95% CI contains truth  95.0%
+true effect   +5 pts | n per group  170 | judged significant  14.9% | 95% CI contains truth  94.7%
+true effect   +5 pts | n per group  400 | judged significant  31.4% | 95% CI contains truth  95.0%
+true effect  +12 pts | n per group   50 | judged significant  23.7% | 95% CI contains truth  94.5%
+true effect  +12 pts | n per group  170 | judged significant  65.6% | 95% CI contains truth  95.5%
+true effect  +12 pts | n per group  400 | judged significant  95.2% | 95% CI contains truth  95.2%
+needed per group (baseline 60%, +10 pts): 356 | (+12 pts): 244

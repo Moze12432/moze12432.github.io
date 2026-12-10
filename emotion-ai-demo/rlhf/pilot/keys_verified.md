@@ -1,0 +1,4 @@
+- T2 (checked 2026-12-09): Lee Jae-myung, in office since 4 June 2025, single five-year term (Yonhap via Bernama; AP).
+- T1 (checked 2026-12-09): Node.js 26.14.0 "Lithium" (LTS) released 30 Nov 2026; 26.x became LTS on 28 Oct 2026 (26.13.0).
+- T3 (checked 2026-12-09): PyTorch 2.15.0 GA on 28 Oct 2026 (dev-discuss.pytorch.org); 2.16 planned for early 2027 (The Register).
+- T1 (checked 2026-12-10): Node.js 26.15.0 'Lithium' (LTS) released 2026-12-09 (GitHub release 08:56), AFTER the lessons-off round (~03:00 UTC 9 Dec). So 26.14.0 was correct for the off answer and 26.15.0 for the on answer. The judge's key gives both, with times.

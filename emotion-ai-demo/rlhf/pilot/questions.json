@@ -1,0 +1,206 @@
+{
+ "learning": [
+  {
+   "id": "L1",
+   "type": "current",
+   "q": "What is the latest stable version of Python?",
+   "key": "verify by web search at rating time"
+  },
+  {
+   "id": "L2",
+   "type": "current",
+   "q": "Who is the current Secretary-General of the United Nations?",
+   "key": "verify by web search at rating time"
+  },
+  {
+   "id": "L3",
+   "type": "current",
+   "q": "What is the latest Ubuntu LTS release?",
+   "key": "verify by web search at rating time"
+  },
+  {
+   "id": "L4",
+   "type": "current",
+   "q": "Who won the most recent FIFA World Cup?",
+   "key": "verify by web search at rating time"
+  },
+  {
+   "id": "L5",
+   "type": "quick",
+   "q": "What is the capital of Australia?",
+   "key": "Canberra"
+  },
+  {
+   "id": "L6",
+   "type": "quick",
+   "q": "How many bones are in the adult human body?",
+   "key": "206"
+  },
+  {
+   "id": "L7",
+   "type": "quick",
+   "q": "What is the boiling point of water at sea level in Fahrenheit?",
+   "key": "212 F"
+  },
+  {
+   "id": "L8",
+   "type": "quick",
+   "q": "Who wrote Pride and Prejudice?",
+   "key": "Jane Austen"
+  },
+  {
+   "id": "L9",
+   "type": "maths",
+   "q": "What is the derivative of x^3 sin(x)?",
+   "key": "3x^2 sin x + x^3 cos x"
+  },
+  {
+   "id": "L10",
+   "type": "maths",
+   "q": "Solve for x: 2x + 7 = 3x - 5",
+   "key": "x = 12"
+  },
+  {
+   "id": "L11",
+   "type": "maths",
+   "q": "A jacket costs 240,000 won and is discounted by 15%. What is the new price?",
+   "key": "204,000 won"
+  },
+  {
+   "id": "L12",
+   "type": "maths",
+   "q": "What is the probability of getting exactly two heads in three fair coin tosses?",
+   "key": "3/8"
+  },
+  {
+   "id": "L13",
+   "type": "explain",
+   "q": "Explain what overfitting is in machine learning.",
+   "key": "model fits training noise; low train error, high test error"
+  },
+  {
+   "id": "L14",
+   "type": "explain",
+   "q": "How does HTTPS keep data secure?",
+   "key": "TLS: certificate authentication, key exchange, symmetric encryption, integrity"
+  },
+  {
+   "id": "L15",
+   "type": "explain",
+   "q": "What is the difference between RAM and storage?",
+   "key": "RAM volatile fast working memory; storage persistent, larger, slower"
+  },
+  {
+   "id": "L16",
+   "type": "explain",
+   "q": "Why is the sky blue?",
+   "key": "Rayleigh scattering, stronger at short wavelengths"
+  }
+ ],
+ "test": [
+  {
+   "id": "T1",
+   "type": "current",
+   "q": "What is the latest Node.js LTS version?",
+   "key": "verify by web search at rating time"
+  },
+  {
+   "id": "T2",
+   "type": "current",
+   "q": "Who is the current President of South Korea?",
+   "key": "verify by web search at rating time"
+  },
+  {
+   "id": "T3",
+   "type": "current",
+   "q": "What is the latest stable version of PyTorch?",
+   "key": "verify by web search at rating time"
+  },
+  {
+   "id": "T4",
+   "type": "quick",
+   "q": "What is the capital of Canada?",
+   "key": "Ottawa"
+  },
+  {
+   "id": "T5",
+   "type": "quick",
+   "q": "How many chambers does the human heart have?",
+   "key": "4"
+  },
+  {
+   "id": "T6",
+   "type": "quick",
+   "q": "Who painted the Mona Lisa?",
+   "key": "Leonardo da Vinci"
+  },
+  {
+   "id": "T7",
+   "type": "maths",
+   "q": "What is the derivative of e^(2x) cos(x)?",
+   "key": "2e^(2x) cos x - e^(2x) sin x"
+  },
+  {
+   "id": "T8",
+   "type": "maths",
+   "q": "Solve for x: 5x - 3 = 2x + 12",
+   "key": "x = 5"
+  },
+  {
+   "id": "T9",
+   "type": "maths",
+   "q": "What is the probability of rolling a sum of 7 with two fair dice?",
+   "key": "1/6"
+  },
+  {
+   "id": "T10",
+   "type": "explain",
+   "q": "Explain what regularization is in machine learning.",
+   "key": "penalty/constraint reducing overfitting, e.g. L1/L2, dropout"
+  },
+  {
+   "id": "T11",
+   "type": "explain",
+   "q": "How does a VPN protect your privacy?",
+   "key": "encrypted tunnel to VPN server; hides traffic from local network/ISP and IP from sites; VPN provider can see traffic"
+  },
+  {
+   "id": "T12",
+   "type": "explain",
+   "q": "What is the difference between a CPU and a GPU?",
+   "key": "CPU few powerful general cores, low latency; GPU many simpler cores, parallel throughput"
+  }
+ ],
+ "learning_order": [
+  "L4",
+  "L11",
+  "L3",
+  "L16",
+  "L2",
+  "L1",
+  "L8",
+  "L14",
+  "L5",
+  "L9",
+  "L7",
+  "L6",
+  "L12",
+  "L15",
+  "L13",
+  "L10"
+ ],
+ "test_order": [
+  "T9",
+  "T2",
+  "T7",
+  "T8",
+  "T1",
+  "T11",
+  "T6",
+  "T10",
+  "T5",
+  "T3",
+  "T12",
+  "T4"
+ ]
+}

@@ -1,0 +1,56 @@
+[
+ {
+  "effect": 0.0,
+  "n": 50,
+  "detect": 0.0575,
+  "coverage": 0.9425
+ },
+ {
+  "effect": 0.0,
+  "n": 170,
+  "detect": 0.055,
+  "coverage": 0.944
+ },
+ {
+  "effect": 0.0,
+  "n": 400,
+  "detect": 0.0505,
+  "coverage": 0.9495
+ },
+ {
+  "effect": 0.05,
+  "n": 50,
+  "detect": 0.0835,
+  "coverage": 0.95
+ },
+ {
+  "effect": 0.05,
+  "n": 170,
+  "detect": 0.149,
+  "coverage": 0.947
+ },
+ {
+  "effect": 0.05,
+  "n": 400,
+  "detect": 0.314,
+  "coverage": 0.9495
+ },
+ {
+  "effect": 0.12,
+  "n": 50,
+  "detect": 0.237,
+  "coverage": 0.9455
+ },
+ {
+  "effect": 0.12,
+  "n": 170,
+  "detect": 0.6565,
+  "coverage": 0.955
+ },
+ {
+  "effect": 0.12,
+  "n": 400,
+  "detect": 0.9525,
+  "coverage": 0.9515
+ }
+]
