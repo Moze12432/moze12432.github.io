@@ -917,6 +917,10 @@ def _with_block(messages, block, note):
             break
     return msgs
 
+# Errors that say nothing about the tools (limits, timeouts, network): web search stays on and the next model can use it.
+_NOT_A_TOOL_ERROR = re.compile(r"timeout|timed out|connection|rate.?limit|\b429\b|\b413\b|request too large|"
+                               r"tokens per (minute|day)|requests per (minute|day)|quota|service unavailable|\b50[234]\b", re.I)
+
 def llm_with_fallback(messages, max_retries=2):
     models_to_try = ["openai/gpt-oss-120b", "openai/gpt-oss-20b"]   # main model, then fallback
     opts = st.session_state.get("_llm_opts") or {}
@@ -951,8 +955,8 @@ def llm_with_fallback(messages, max_retries=2):
             except Exception as e:
                 err = f"{type(e).__name__}: {e}"
                 print(f"[LLM] {model} attempt {attempt + 1}{' (with tools)' if use_tools else ''} failed: {err[:600]}", flush=True)
-                if use_tools and not re.search(r"timeout|timed out|connection", err, re.I):
-                    _tools_off(err)
+                if use_tools and not _NOT_A_TOOL_ERROR.search(err):
+                    _tools_off(err)     # pause web search/Python only when the tool itself failed
                 wanted = _failed_tool_query(err) if not opts.get("quiet") and st.session_state.get("web_on", True) else None
                 if wanted and not searched:
                     searched = True
